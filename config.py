@@ -1,7 +1,7 @@
 import os
 
 # Bot token @Botfather
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "7285068108:AAE0J9EsQUwGQtygNbcYu78p-LVK_Yt3sdc")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "7959266432:AAFWS3sIOCdXvQCOo4sSaJLkaNJfLOZWegQ")
 
 # Your API ID from my.telegram.org
 API_ID = int(os.environ.get("API_ID", "26605094"))
@@ -14,7 +14,7 @@ ADMINS = int(os.environ.get("ADMINS", "1791345486"))
 
 # Your Mongodb Database Url
 # Warning - Give Db uri in deploy server environment variable, don't give in repo.
-DB_URI = os.environ.get("DB_URI", "mongodb+srv://rajrph54_db_user:pEN1GikquWKlDcGZ@cluster0.evnmi8x.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0") # Warning - Give Db uri in deploy server environment variable, don't give in repo.
+DB_URI = os.environ.get("DB_URI", "mongodb+srv://gennx7701_db_user:7MlZIgEVbasEZ883@cluster0.or0exu8.mongodb.net/?appName=Cluster0") # Warning - Give Db uri in deploy server environment variable, don't give in repo.
 DB_NAME = os.environ.get("DB_NAME", "idfinderpro")
 
 # Force Subscription Channel
